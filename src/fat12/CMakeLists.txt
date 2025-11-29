@@ -1,0 +1,22 @@
+include_directories(.)
+add_library(fat12 STATIC
+    alloc_cluster.c
+    create_floppy_vbr.c
+    file_extract.c
+    file_insert.c
+    find_file.c
+    find_free_cluster.c
+    find_free_dir_ent.c
+    free_clusters.c
+    get_cluster_data_pointer.c
+    get_cluster.c
+    get_free_space.c
+    get_sfn.c
+    is_free_dir_ent.c
+    set_cluster.c
+    sfn_to_full.c
+    stamp_entry.c
+    fat12.h
+    fat12_sfn.h
+    fat12_defaults.h
+)

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="502.77396"
+   height="506.01541"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="floppy.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   version="1.1">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective2406"
+       inkscape:persp3d-origin="250 : 166.66667 : 1"
+       inkscape:vp_z="500 : 250 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 250 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <linearGradient
+       id="linearGradient9737">
+      <stop
+         style="stop-color: rgb(255, 255, 255); stop-opacity: 1;"
+         offset="0"
+         id="stop9739" />
+      <stop
+         style="stop-color: rgb(207, 207, 207); stop-opacity: 1;"
+         offset="1.0000000"
+         id="stop9741" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient9798">
+      <stop
+         style="stop-color: rgb(255, 255, 255); stop-opacity: 0;"
+         offset="0.0000000"
+         id="stop9800" />
+      <stop
+         style="stop-color: rgb(0, 0, 0); stop-opacity: 1;"
+         offset="1.0000000"
+         id="stop9802" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient9729">
+      <stop
+         style="stop-color: rgb(0, 0, 0); stop-opacity: 1;"
+         offset="0.0000000"
+         id="stop9731" />
+      <stop
+         style="stop-color: rgb(80, 80, 80); stop-opacity: 1;"
+         offset="1.0000000"
+         id="stop9733" />
+    </linearGradient>
+    <inkscape:perspective
+       id="perspective2458"
+       inkscape:persp3d-origin="16 : 10.666667 : 1"
+       inkscape:vp_z="32 : 16 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 16 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     gridtolerance="10000"
+     guidetolerance="10"
+     objecttolerance="10"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="328.30953"
+     inkscape:cy="-16.232203"
+     inkscape:document-units="px"
+     inkscape:current-layer="g2409"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="821"
+     inkscape:window-x="0"
+     inkscape:window-y="26"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-120.26121,-113.51125)">
+    <g
+       id="g2409"
+       transform="matrix(1.2740008,0,0,1.2740008,55.674214,47.113)"
+       inkscape:export-filename="Z:\PDATA\DESKTOP\floppy.png"
+       inkscape:export-xdpi="11.383053"
+       inkscape:export-ydpi="11.383053">
+      <path
+         id="path551"
+         d="m 52.5712,53.9929 354.4318,0 36.46,35.6127 L 441.768,447.429 53.4191,445.733 52.5712,53.9929 z"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:3.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <path
+         sodipodi:nodetypes="cccccccc"
+         id="path552"
+         d="m 371.39,53.9929 0,91.5761 c 0,0 -2.544,13.566 -16.111,17.806 -13.566,0.847 -198.413,0.848 -198.413,0.848 -0.848,0.848 -11.871,-6.784 -12.719,-11.871 -0.848,-5.088 -1.696,-6.783 -1.696,-6.783 0,0 1.696,-92.424 0.848,-92.424 -0.848,0 228.939,0.8479 228.091,0.8479 z"
+         style="fill:#a3a6a6;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.32865;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none"
+         transform="matrix(1,0,0,1.15258,0,-6.41312)"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="249.86298"
+         x="89.879768"
+         height="185.69498"
+         width="321.36252"
+         id="rect553"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="240.5358"
+         x="410.39435"
+         height="9.3271484"
+         width="0"
+         id="rect554"
+         style="fill:#808080;fill-rule:evenodd;stroke-width:1pt" />
+      <path
+         id="path555"
+         d="m 334.929,76.0389 c -0.848,0 -52.571,0 -52.571,0 l 0,89.0321 52.571,0 0,-89.0321 z"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="249.86295"
+         x="89.879761"
+         height="55.114929"
+         width="321.36255"
+         id="rect556"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="335.50305"
+         x="105.14236"
+         height="6.7833862"
+         width="287.44565"
+         id="rect557"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="371.11581"
+         x="104.29443"
+         height="5.9354548"
+         width="287.44565"
+         id="rect558"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="406.72852"
+         x="105.14236"
+         height="5.9354548"
+         width="286.59772"
+         id="rect559"
+         style="fill:#323232;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="75.190964"
+         x="159.40939"
+         height="5.0875092"
+         width="78.856766"
+         id="rect567"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="87.909775"
+         x="161.10522"
+         height="5.0875473"
+         width="58.506653"
+         id="rect568"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="100.62862"
+         x="161.10522"
+         height="5.0875092"
+         width="76.313004"
+         id="rect569"
+         style="fill:#180003;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="261.73383"
+         x="105.99029"
+         height="5.9354858"
+         width="114.46949"
+         id="rect570"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="277.84436"
+         x="106.83821"
+         height="5.0875244"
+         width="44.091949"
+         id="rect571"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+      <rect
+         y="277.84439"
+         x="178.06367"
+         height="5.087512"
+         width="33.916901"
+         id="rect572"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:1pt"
+         inkscape:export-filename="Z:\PDATA\Code\projects\zerospace\jg\fat_imgen\trunk\graphics\floppy_64x64.png"
+         inkscape:export-xdpi="11.383053"
+         inkscape:export-ydpi="11.383053" />
+    </g>
+  </g>
+</svg>
